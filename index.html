@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Profesional - Marco Scrum</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; display: flex; height: 100vh; }
+        .login-sidebar { width: 250px; background: #2c3e50; color: white; padding: 20px; box-sizing: border-box; }
+        .main-content { flex-grow: 1; padding: 30px; background: #f4f7f6; overflow-y: auto; }
+        input { width: 100%; padding: 10px; margin: 10px 0; border-radius: 4px; border: none; box-sizing: border-box; }
+        button { background: #27ae60; color: white; border: none; padding: 12px; width: 100%; cursor: pointer; border-radius: 4px; font-weight: bold; }
+        button:hover { background: #2ecc71; }
+        .post { background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; }
+    </style>
+</head>
+<body>
+    <div class="login-sidebar">
+        <h3>Iniciar Sesión</h3>
+        <p>Acceso para editores</p>
+        <label>Correo Electrónico:</label>
+        <input type="email" placeholder="ejemplo@correo.com">
+        <label>Contraseña:</label>
+        <input type="password">
+        <button>Entrar al Panel</button>
+    </div>
+    <div class="main-content">
+        <nav>
+            <strong>Inicio</strong> | Artículos | <a href="docs/PREPARACION.md" style="color: #2980b9; text-decoration: none;">Documentación</a>
+        </nav>
+        <h1>Bitácora de Desarrollo Ágil</h1>
+        <div class="post">
+            <h2>Sprint 1: Software funcionando</h2>
+            <p>Siguiendo la filosofía ágil, hemos priorizado una interfaz funcional. El diseño incluye un panel lateral de acceso y una sección de artículos clara.</p>
+        </div>
+        <div class="post">
+            <h2>Sprint 2: Documentación Ligera</h2>
+            <p>La documentación de este proyecto no es burocrática. Se encuentra integrada en el repositorio en formato Markdown para facilitar su actualización.</p>
+        </div>
+    </div>
+</body>
+</html>
